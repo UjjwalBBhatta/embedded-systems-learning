@@ -2,7 +2,7 @@ import time
 from machine import Pin
 
 drive = Pin(25, Pin.OUT, value=0)
-sense = Pin(32, Pin.IN, Pin.PULL_DOWN)
+sense = Pin(32, Pin.IN)
 
 PERIOD_MS = 2000
 PULSE_MS = 5
