@@ -30,7 +30,7 @@ def motor_drive():
     """A function to turn motor on"""
     global motor_state, motor_start_time, sensor_value
     now = time.ticks_ms()
-    if motor_state == M_RESTING:
+    if motor_state == M_RESTING and sensor_value == DRY:
         motor.value(1)
         print("LED_ON")
         motor_start_time = now
@@ -93,4 +93,7 @@ def sensor_drive():
         else:
             count += 1
 
+while True:
+    sensor_drive()
+    motor_drive()
 
