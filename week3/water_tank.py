@@ -65,6 +65,8 @@ def buttonPress():    #Returns a boolean
             if button.value() == 0:
                 return True
             button_trigger_last = button_now
+    else:
+        return False
 
 
 def sensor_drive():
