@@ -53,7 +53,8 @@ def motor_drive():
             if time.ticks_diff(led_now, blink_period)>300:
                 error_led.value(not error_led.value())
                 blink_period = led_now
-        motor_state = "M_RESTING"
+        motor_state = M_RESTING
+        sensor_value = ""
         error_led.value(0)
         print("ERROR RESOLVED; MOTOR STATE: RESTING")  #Mayb add a resolution time later
 
